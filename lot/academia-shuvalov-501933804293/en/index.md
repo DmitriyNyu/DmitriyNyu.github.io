@@ -1,0 +1,144 @@
+# Hotel room · 63.6 m²
+
+> ACADEMIA Shuvalov Mansion in Saint Petersburg: hotel room, 63.6 m². Rental programme, claimed yield 10.01%. Facts with sources.
+
+HTML: https://roomfacts.com/lot/academia-shuvalov-501933804293/en/ · Language: en · RU version: https://roomfacts.com/lot/academia-shuvalov-501933804293/index.md
+
+[Home](https://roomfacts.com/en/index.md) › [Russia](https://roomfacts.com/ru/?lang=en) › [Saint Petersburg](https://roomfacts.com/ru/sankt-peterburg/en/index.md) › [ACADEMIA Shuvalov Mansion](https://roomfacts.com/ru/sankt-peterburg/academia-shuvalov/en/index.md)
+
+ [Status checked]
+
+Price: from 50 million ₽ — listing price on 09.12.2026; the seller states the exact price when asked
+
+[Open the listing on the seller’s site (academia-suites.ru)](https://academia-suites.ru/commercial-real-estate/tproduct/4869537101-501933804293-nomer-v-academia-osobnyak-shuvalova) Seen in the listing: 2026-12-09
+
+ [Ask about this project](https://roomfacts.com/dossier-soon/?p=academia-shuvalov-501933804293&place=lot&lang=en) [see sample](https://roomfacts.com/dossier-sample/akvilon-signal/en/index.md) sample in Russian, Moscow property
+
+## Overview
+
+### Unit details
+
+- **Price**: from 50 million ₽ — listing price on 09.12.2026; the seller states the exact price when asked [seller's claim] (Source type: seller; [store.tildaapi.com](https://store.tildaapi.com/api/getproductslist/?storepartuid=133588646413); Quote: «От 50 МЛН»)
+- **Area, m²**: 63.6 [seller's claim] (Source type: seller; Checked: 2026-12-09; [store.tildaapi.com](https://store.tildaapi.com/api/getproductslist/?storepartuid=133588646413); Quote: «Площадь: 63,6 м²»)
+- **Room type**: hotel room [seller's claim] (Source type: seller; Checked: 2026-12-09; [store.tildaapi.com](https://store.tildaapi.com/api/getproductslist/?storepartuid=133588646413); Quote: «Номер в ACADEMIA Особняк Шувалова»)
+- **Claimed yield**: 10.01% a year [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/commercial-real-estate/tproduct/4869537101-501933804293-nomer-v-academia-osobnyak-shuvalova); Quote: «доход 10,01%»)
+- **Monthly payment**: 453 150 ₽ [seller's claim] (Source type: seller; Checked: 2026-12-09; [store.tildaapi.com](https://store.tildaapi.com/api/getproductslist/?storepartuid=133588646413); Quote: «МАП: 453 150 р»)
+- **Annual payment**: 5 437 800 ₽ [seller's claim] (Source type: seller; Checked: 2026-12-09; [store.tildaapi.com](https://store.tildaapi.com/api/getproductslist/?storepartuid=133588646413); Quote: «ГАП: 5 437 800 р»)
+
+### Project: [ACADEMIA Shuvalov Mansion](https://roomfacts.com/ru/sankt-peterburg/academia-shuvalov/en/index.md)
+
+- **Project status**: operating since 2024 [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/projects); Quote: «работает с 2024 года»)
+- **Title type**: non-residential (commercial) premises with its own cadastral number [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/nedvishimost-v-osobnyakah); Quote: «Юридически это нежилое помещение, то есть коммерческая недвижимость.»)
+- **Rental programme**: lease to the operator from 10 years, registration with Rosreestr, non-residential premises [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/commercial-real-estate); Quote: «Гостиничный оператор и ресторанный альянс ACADEMIA берут в аренду помещения по долгосрочному договору от 10 лет для ведения бизнеса.»)
+- **Operator**: ACADEMIA hotel operator and restaurant alliance [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/commercial-real-estate); Quote: «Гостиничный оператор и ресторанный альянс ACADEMIA берут в аренду помещения по долгосрочному договору от 10 лет для ведения бизнеса.»)
+
+### City: [Saint Petersburg](https://roomfacts.com/ru/sankt-peterburg/en/index.md)
+
+- **Region**: Saint Petersburg is a city of federal significance (Source type: official; Checked: 2026-10-26; [kremlin.ru](http://kremlin.ru/acts/constitution/item); Quote: «Москва, Санкт-Петербург, Севастополь — города федерального значения;»)
+
+[Climate and seasonality — on the city page](https://roomfacts.com/ru/sankt-peterburg/en/index.md)
+
+## Rental
+
+### Project details
+
+- **Rental programme**: lease to the operator from 10 years, registration with Rosreestr, non-residential premises [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/commercial-real-estate); Quote: «Гостиничный оператор и ресторанный альянс ACADEMIA берут в аренду помещения по долгосрочному договору от 10 лет для ведения бизнеса.»)
+- **Rental programme type**: lease to the operator from 10 years, registration with Rosreestr, non-residential premises [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/commercial-real-estate); Quote: «Гостиничный оператор и ресторанный альянс ACADEMIA берут в аренду помещения по долгосрочному договору от 10 лет для ведения бизнеса.»)
+- **Seller-stated income**: a fixed monthly rent payment under the lease [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/commercial-real-estate); Quote: «фиксированный ежемесячный доход от аренды»)
+- **Rental contract term**: lease to the operator from 10 years, registration with Rosreestr, non-residential premises [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/commercial-real-estate); Quote: «Гостиничный оператор и ресторанный альянс ACADEMIA берут в аренду помещения по долгосрочному договору от 10 лет для ведения бизнеса.»)
+
+## Project and operator
+
+### Project details
+
+- **Project type**: boutique hotel in a heritage mansion; non-residential premises [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/nedvishimost-v-osobnyakah); Quote: «Юридически это нежилое помещение, то есть коммерческая недвижимость.»)
+- **Brand**: ACADEMIA [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia.spb.ru](https://academia.spb.ru/); Quote: «Коллекция отелей ACADEMIA»)
+- **Operator**: ACADEMIA hotel operator and restaurant alliance [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/commercial-real-estate); Quote: «Гостиничный оператор и ресторанный альянс ACADEMIA берут в аренду помещения по долгосрочному договору от 10 лет для ведения бизнеса.»)
+- **Developer / seller**: ACADEMIA group [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/commercial-real-estate); Quote: «ГК ACADEMIA занимается организацией инвестиционных проектов в объектах культурного наследия (ОКН) под ключ»)
+- **Stars**: 4 [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/projects); Quote: «Действующий отель 4★ в историческом центре Петербурга.»)
+- **Project status**: operating since 2024 [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/projects); Quote: «работает с 2024 года»)
+- **Number of rooms**: 61 [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/projects); Quote: «Номерной фонд: 61»)
+- **Address**: Saint Petersburg, Mokhovaya, 10 [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/projects); Quote: «Санкт-Петербург, Моховая, д. 10»)
+- **Title type**: non-residential (commercial) premises with its own cadastral number [seller's claim] (Source type: seller; Checked: 2026-12-09; [academia-suites.ru](https://academia-suites.ru/nedvishimost-v-osobnyakah); Quote: «Юридически это нежилое помещение, то есть коммерческая недвижимость.»)
+
+### Red flags
+
+no data on red flags
+
+Official sources have not been checked yet.
+
+[Project page: ACADEMIA Shuvalov Mansion](https://roomfacts.com/ru/sankt-peterburg/academia-shuvalov/en/index.md)
+
+## Tax and law
+
+Tax and law are the same for the whole project: the full section with sources is on the project page. [ACADEMIA Shuvalov Mansion → Tax and law](https://roomfacts.com/ru/sankt-peterburg/academia-shuvalov/en/index.md)
+
+## What we don't know
+
+What our sources do not confirm — and ready questions you can ask the seller yourself.
+
+**Not found** (6): Floor, View, Coordinates, Year-round or seasonal, Owner's share of income, Owner nights per year
+
+**Seller's claim** (20): Price, Currency, Area, m², Room type, Claimed yield, Monthly payment, Annual payment, Address, Project type, Brand, Operator, Developer / seller, Project status, Stars, Number of rooms, Rental programme, Rental programme type, Seller-stated income, Rental contract term, Title type
+
+Where we searched: academia-suites.ru
+
+### Questions for the seller
+
+#### Unit and price
+
+1. What is the final price and what does it include (furniture, taxes, commission)?
+2. Please clarify "Currency" and send a document that confirms it.
+3. What is the unit area on the tapu (gross/net)?
+4. Please clarify "Room type" and send a document that confirms it.
+5. Which floor is the unit on?
+6. Please clarify "View" and send a document that confirms it.
+7. What is the claimed yield based on? Are there statements of actual payouts to owners for past years?
+
+#### Project
+
+1. What monthly payment does the listing state?
+2. What annual payment does the listing state?
+3. What is the exact address and plot number (ada/parsel)?
+4. Please clarify "Coordinates" and send a document that confirms it.
+5. Is this a hotel, apart-hotel or serviced residence according to its documents?
+6. Does the hotel operate under a chain brand, and under what agreement (franchise, management)?
+7. Which legal entity operates the hotel? Please send its name and tax number.
+8. Who is selling the unit: the developer, the operator or a private owner via an agency?
+9. Is the hotel operating or under construction? If under construction, what completion date is in the contract?
+10. What star rating is on the KTB licence?
+11. How many rooms does the hotel have and how many are sold to private owners?
+12. In which months is the hotel open?
+
+#### Rental
+
+1. Is there a rental programme? Please send a sample contract.
+2. Is it a rental pool or individual letting of the unit?
+3. What share of rental income goes to the owner and on what base is it calculated?
+4. Does a contract provide for the payments? If so, who is responsible for them, for how long, and what happens if the operator changes?
+5. How many nights per year can the owner stay and in which months?
+6. What is the term of the rental contract and how can it be terminated?
+
+#### Title and documents
+
+1. Is a separate tapu issued for the unit? Please send a copy with the plot number.
+
+[What is a lot dossier](https://roomfacts.com/check/?lot=academia-shuvalov-501933804293)
+
+## Sources
+
+### Listings (all sources and duplicates)
+
+| URL | Seller | First seen | Last seen | Status |
+| --- | --- | --- | --- | --- |
+| [academia-suites.ru](https://academia-suites.ru/commercial-real-estate/tproduct/4869537101-501933804293-nomer-v-academia-osobnyak-shuvalova) | ACADEMIA group | 2026-12-09 | 2026-12-09 | opens |
+
+### Fact sources
+
+- [store.tildaapi.com](https://store.tildaapi.com/api/getproductslist/?storepartuid=133588646413) — Price, Currency, Area, m², Room type, Monthly payment, Annual payment · 2026-12-09
+- [academia-suites.ru](https://academia-suites.ru/commercial-real-estate/tproduct/4869537101-501933804293-nomer-v-academia-osobnyak-shuvalova) — Claimed yield · 2026-12-09
+- [academia-suites.ru](https://academia-suites.ru/projects) — Address, Project status, Stars, Number of rooms · 2026-12-09
+- [academia-suites.ru](https://academia-suites.ru/nedvishimost-v-osobnyakah) — Project type, Title type · 2026-12-09
+- [academia.spb.ru](https://academia.spb.ru/) — Brand · 2026-12-09
+- [academia-suites.ru](https://academia-suites.ru/commercial-real-estate) — Operator, Developer / seller, Rental programme, Rental programme type, Seller-stated income, Rental contract term · 2026-12-09
+- [kremlin.ru](http://kremlin.ru/acts/constitution/item) — Region · 2026-10-26
